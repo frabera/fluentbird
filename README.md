@@ -1,10 +1,11 @@
 # FluentBird
-
+> [!NOTE]
+> **Also check out [FluentFox](https://github.com/Deathbyteacup/fluentfox)**: Fluent Design and Mica for Firefox, in the style of Microsoft Edge.
 <p align="center">
   <picture>
-    <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo dark.png?cb=1" media="(prefers-color-scheme: dark)">
-    <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo.png?cb=1" media="(prefers-color-scheme: light)">
-    <img src="https://www.dannyking.co.uk/github/fluentbird-logo.png" alt="FluentBird Logo" style="width:50%;">
+    <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo-dark-2.png?cb=1" media="(prefers-color-scheme: dark)">
+    <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo-light-2.png?cb=1" media="(prefers-color-scheme: light)">
+    <img src="https://www.dannyking.co.uk/github/fluentbird-logo-light-2.png" alt="FluentBird Logo" style="width:50%;">
   </picture>
 </p>
 
@@ -15,7 +16,7 @@ Created by Danny King - www.dannyking.co.uk
 Released under the MIT License
 
 <p align="center">
-  <img src="https://www.dannyking.co.uk/github/fluentbird-preview.png" alt="FluentBird Screenshot" style="width:90%;">
+  <img src="https://www.dannyking.co.uk/github/fluent-preview-2a.png" alt="FluentBird Screenshot" style="width:90%;">
 </p>
 
 ---------------------------------------------------------------
@@ -30,10 +31,36 @@ There may be some bugs and issues, specifically when using operating systems oth
 If reporting an issue, please use the report templates, including the OS and version you're using, the version of Thunderbird, and any specific settings related to the bug. 
 Thanks!
 
-1.1.4 Release Notes
+2.0.0 Release Notes
 --------
-- Fixes missing search folder icons with a new fluent icon
-- Fixes missing "twisty" icons on date sort headers
+FluentBird 2.0 has arrived, this is a major update to the theme with brand new icons and deeper styling that goes further than the previous versions. It now includes Fluent styling app-wide.
+As this is a major update, please download all icons, and note there is now a new userContent.css file that must also be included.
+
+- Added: Fluent icons in right-click menus across Thunderbird, including mail, folders, compose, address book, calendar, tasks, chat and the menu bar
+- Added: On/off menu items like Favourite Folder and Menu Bar show a Fluent icon that turns blue and filled when on
+- Added: Acrylic right-click menus and drop-downs (Windows 11)
+- Added: Mica on the folder list and the Calendar, Tasks and Chat sidebars (Windows 11)
+- Added: Fluent icons replace Thunderbird's built-in icons throughout the app
+- Added: Full-colour Fluent tab icons
+- Added: Fluent icons on the Account Central page
+- Added: Fluent styling for Settings, Account Settings and Add-ons
+- Improved: Right-click menus redesigned with rounded corners, roomier items, subtle hover and cleaner dividers
+- Improved: Unread emails now have a blue sender name, blue accent bar and bold subject and date
+- Improved: The message list now has full-width white rows, single dividers and a soft grey background
+- Improved: The message counter at the top of the current folder / inbox is now a small, stylish pill beside the folder name
+- Improved: Quick Filter design refined, now shows when it's on with a filled blue icon instead of a seperate indicator
+- Improved: New mail window redesigned with Fluent icons, Fluent text fields, tidier spacing, an a minimalist header area and a filled blue Send button
+- Improved: Address book now uses Fluent icons, with rounded rows and a selection marker
+- Improved: Calendar has a Fluent Day/Week/Month switcher, rounded events and Fluent icons
+- Improved: Tasks restyled with round completion circles, larger rows and better spacing
+- Improved: Task filters are better spaced
+- Improved: Chat has rounded rows, a subtle selection and a Fluent message box
+- Improved: Segoe UI Variable font and Fluent's text sizes have been applied throughout
+- Improved: Fluent blue accent, neutral greys, consistent rounded corners, smooth hover effects and keyboard focus rings across the app
+- Improved: Selected folders show a Windows 11-style blue marker
+- Improved: Notice bars above emails (like the privacy notice) now have fluent icons, and the appearence refined
+- Improved: Dark mode improved - icons are bright and readable, and sidebars stay distinct from the rest of the window when it isn't focused
+- Fixed: Text in the main window no longer looks faded
 
 Credits
 --------
@@ -46,32 +73,26 @@ Copyright (c) Microsoft Corporation.
 Setup Instructions
 ------------------
 
-1. Enable userChrome.css
+1. Copy the included files to the `chrome` folder in your Thunderbird profile directory:
+   - Click on Help > Troubleshooting information
+   - Scroll down to "Profile Folder" under "Application Basics" and click "Open Folder"
+   - Create a new folder named `chrome` inside this folder, if it does not already exist
+   - Place the userChrome.css file and all folders into the 'chrome' directory
+   
+2. Enable custom CSS themes
    - Open Thunderbird  
-   - Go to **Settings** > **General**  
-   - Click **Config Editor…** under **Advanced**  
-   - Search for `toolkit.legacyUserProfileCustomizations.stylesheets`  
-   - Set it to `true`  
-   - Restart Thunderbird
-
-2. Enable the Mica flags in Thunderbird’s (Firefox-based) advanced configuration:  
-   - Open Thunderbird  
-   - Go to **Settings** > **General**  
-   - Scroll down and click **Config Editor…** under **Advanced**  
-   - In the search bar, type `widget.windows.mica` and set it to `true`  
-   - Search for `widget.windows.mica.popups` and set it to `2`
+   - Go to **Tools** > **Account Settings**
+   - Scroll to the bottom of the **General** tab
+   - Scroll down to the bottom and click the **Advanced** button  
+   - Search for `toolkit.legacyUserProfileCustomizations.stylesheets` and set it to `true`
+   - Search for `widget.windows.mica` and set it to `true` (Windows 11 ONLY)
+   - Search for `widget.windows.mica.popups` and set it to `2` (Windows 11 ONLY)
 
 3. Make sure no other theme is selected in Thunderbird settings.
    *Do not* select Light, Dark, or any theme from the Thunderbird extension store.
    The theme must be set to "System Theme" or simply unselected.
-
-4. Copy the included files to the `chrome` folder in your Thunderbird profile directory:
-   - Click on Help > Troubleshooting information
-   - Scroll down to "Profile Folder" under "Application Basics" and click "Open Folder"
-   - Create a new folder named `chrome` inside your profile folder, if it does not already exist
-   - Place the userChrome.css file and all folders into the 'chrome' directory
    
-5. Restart Thunderbird.
+4. Restart Thunderbird.
 
 ---------------------------------------------------------------
 
