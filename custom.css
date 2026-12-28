@@ -1,40 +1,45 @@
 /* CUSTOM CSS - PLACE YOUR CUSTOM OVERRIDES BELOW */
 /* Put the reply button, subject and icons on one line */
 /* Thread card: button + subject on one line */
+/* THREAD CARD: Reduce space after expand/collapse button */
+/* THREAD CARD: Compact single-line layout */
+
 #threadTree[rows="thread-card"] .thread-card-dynamic-row {
   display: grid !important;
-  grid-template:
-    "button subject info"
-    / auto 1fr auto !important;
-
+  grid-template: "button subject info" / max-content minmax(0, 1fr) max-content !important;
   align-items: center !important;
   column-gap: 4px !important;
   row-gap: 0 !important;
-
-  padding: 0 !important;
   margin: 0 !important;
+  padding: 0 !important;
 }
 
 #threadTree[rows="thread-card"] .thread-card-button {
   grid-area: button !important;
-  align-self: center !important;
+  width: fit-content !important;
+  min-width: 0 !important;
   margin: 0 !important;
+  padding-inline: 2px !important;
 }
 
 #threadTree[rows="thread-card"] .thread-card-subject-container {
   grid-area: subject !important;
   min-width: 0 !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
   overflow: hidden !important;
-  text-overflow: ellipsis !important;
   white-space: nowrap !important;
-  align-self: center !important;
+}
+
+#threadTree[rows="thread-card"] .thread-card-subject-container .subject {
+  margin-left: 0 !important;
 }
 
 #threadTree[rows="thread-card"] .thread-card-icon-info {
   grid-area: info !important;
   display: flex !important;
   align-items: center !important;
-  align-self: center !important;
   justify-self: end !important;
   gap: 2px !important;
   margin: 0 !important;
@@ -44,6 +49,31 @@
 #threadTree[rows="thread-card"] .thread-card-icon-info > * {
   margin: 0 !important;
   padding: 0 !important;
+}
+
+/* THREAD BUTTON: Compact outlined style */
+#threadTree[rows="thread-card"] .thread-card-button {
+  min-height: 22px !important;
+  padding: 1px 5px !important;
+  border: 1px solid #888 !important;
+  border-radius: 5px !important;
+  background: transparent !important;
+  /* display: inline-flex !important; */
+  align-items: center !important;
+  gap: 3px !important;
+}
+
+/* Hover */
+#threadTree[rows="thread-card"] .thread-card-button:hover {
+  background: rgba(128, 128, 128, 0.12) !important;
+  border-color: #47a2e3 !important;
+}
+
+/* Dark theme */
+@media (prefers-color-scheme: dark) {
+  #threadTree[rows="thread-card"] .thread-card-button {
+    border-color: #555 !important;
+  }
 }
 
 /* Subject indent for child rows with replies */
@@ -59,7 +89,7 @@ tr.children
   margin-top: 10px !important;
 }
 
-#starMessageButton {
+/* #starMessageButton { */
   /* min-width: 36px !important;
 	min-height: 36px !important; */
   /* display: block !important; */
@@ -70,7 +100,11 @@ tr.children
   /* min-inline-size: 32px; */
   /* margin: 4px 1px; */
   /* padding: 1px 5px; */
-}
+/* } */
+
+/* #starMessageButton > img { */
+  /* width: 20px; */
+/* } */
 
 /* :root[uidensity="touch"] #starMessageButton{
 padding: 5px;
@@ -114,10 +148,6 @@ padding: 5px;
   /* #hdrReplyListButton .toolbarbutton-icon {
 		padding-right: 6px !important;
 	} */
-
-  #starMessageButton > img {
-    /* width: 20px; */
-  }
 
   #otherActionsButton::before {
     left: 8px !important;
@@ -193,28 +223,7 @@ li[aria-label="Feed RSS"] {
 		border-radius: inherit;
 	} */
 
-.message-header-wrap {
-  /* @media (max-width: 768px) { */
-  &:not([hidden]) {
-    /* display: flex !important; */
-    /* flex-direction: column !important; */
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    /* gap: 5px !important; */
-  }
 
-  /* } */
-}
-
-.message-header-wrap {
-  &:not([hidden]) {
-    /* display: flex !important; */
-    /* flex-direction: column !important; */
-    flex-direction: row-reverse !important;
-    align-items: flex-start !important;
-    /* gap: 5px !important; */
-  }
-}
 
 /* .header-buttons-container {
   @media (max-width: 768px) {
