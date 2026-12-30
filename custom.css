@@ -190,12 +190,12 @@ padding: 5px;
   }
 }
 
-li[aria-label="Sync Issues"],
+/* li[aria-label="Sync Issues"],
 li[aria-label="Snoozed"],
 li[aria-label="Conversation History"],
 li[aria-label="Feed RSS"] {
   display: none !important;
-}
+} */
 
 .infobar.animated:not([value="maybeScam"]) {
   @media (prefers-color-scheme: dark) {
@@ -231,14 +231,9 @@ li[aria-label="Feed RSS"] {
   }
 } */
 
-/* threads pane unread colour table view */
-#threadTree tr[data-properties~="unread"] {
-  color: #47a2e3 !important;
-}
-
 /* Define var x */
 .infobar.animated:not([value="maybeScam"]) {
-  --message-bar-background-color: #e6f2fa !important;
+  --message-bar-background-color: #2b9eeb !important;
 }
 
 /* .message-header-buttons-only-icons .toolbarbutton-text, .message-header-buttons-only-text .toolbarbutton-icon */
@@ -286,4 +281,11 @@ tree-view[data-show-grouped-by-sort="true"] .card-layout.children :hover {
 #addressBookButton,
 #chatButton {
   order: 1;
+}
+
+/* Center vertically the reply buttons */
+.header-buttons-container {
+  .message-header-buttons-only-icons & {
+    margin-block: auto !important;
+  }
 }
