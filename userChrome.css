@@ -3161,7 +3161,7 @@ richlistitem:is([is="chat-imconv-richlistitem"], [is="chat-contact-richlistitem"
 		--icon-sparkle-star-sm: var(--fbi-sparkle-16) !important;
 		--icon-sparkle-star-xs: var(--fbi-sparkle-12) !important;
 		--icon-spelling: var(--fbi-text-proofing-tools-16) !important;
-		--icon-star: var(--fbi-star-16) !important;
+		/* --icon-star: var(--fbi-star-16) !important; */
 		--icon-star-sm: var(--fbi-star-12) !important;
 		--icon-subthread-ignored: var(--fbi-eye-off-16) !important;
 		--icon-subtract-circle-sm: var(--fbi-subtract-circle-12) !important;
